@@ -1,20 +1,21 @@
 {
   "schema_version": 1,
   "status": "candidate",
-  "generated_at": "2026-11-29T15:45:44+08:00",
+  "generated_at": "2026-11-29T16:59:29+08:00",
   "core_major": 16,
   "core_version": "v16.61.0",
-  "image_tag": "v16.61.0-20261129.154544",
-  "product_tag": "v16.61.0-20261129.154544-p44efc89d2d16",
-  "product_revision": "44efc89d2d16",
+  "image_tag": "v16.61.0-20261129.165929",
+  "product_tag": "v16.61.0-20261129.165929-pcf0bd22e488a",
+  "product_revision": "cf0bd22e488a",
   "product_sources": {
     "dyeing_finishing": "be37dfaa5b2242a09a416f282e3bace7f012c79dc4019272e7582a8dc9ef6d9e",
     "visual_print": "ede5ae9efdad4b9919a033a5f2b2711c1454338fff113d30965d199bca0ccc7b",
-    "license_core": "f1cd37afa321b9eb2fd57c2361ded2498d27c1d1fef63cbfc2e18f0310005132"
+    "license_core": "f1cd37afa321b9eb2fd57c2361ded2498d27c1d1fef63cbfc2e18f0310005132",
+    "weaving_erp": "3e0ab5d85bffdaa290673be61bc55f3787841bfe4e60ace07f5021d90ecd094c"
   },
-  "base_image": "crpi-ttjxp96yyxek6ba4.cn-shanghai.personal.cr.aliyuncs.com/huangxiaolin/16-neizhang:base-v16.61.0-20261129.154544",
-  "candidate_image": "crpi-ttjxp96yyxek6ba4.cn-shanghai.personal.cr.aliyuncs.com/huangxiaolin/16-neizhang:v16.61.0-20261129.154544-p44efc89d2d16",
-  "changes": 0,
+  "base_image": "crpi-ttjxp96yyxek6ba4.cn-shanghai.personal.cr.aliyuncs.com/huangxiaolin/16-neizhang:base-v16.61.0-20261129.165929",
+  "candidate_image": "crpi-ttjxp96yyxek6ba4.cn-shanghai.personal.cr.aliyuncs.com/huangxiaolin/16-neizhang:v16.61.0-20261129.165929-pcf0bd22e488a",
+  "changes": 1,
   "apps": [
     {
       "key": "FRAPPE_VERSION",
@@ -41,16 +42,16 @@
       "current": "v16.60.1",
       "target": "v16.60.1",
       "commit": null,
-      "reason": "同一主版本的最新正式版"
+      "reason": "跟随 Frappe v16 主版本最新正式版"
     },
     {
       "key": "CRM_VERSION",
       "name": "CRM",
       "repository": "https://github.com/frappe/crm.git",
       "current": "v1.92.0",
-      "target": "v1.92.0",
+      "target": "v16.5.0",
       "commit": null,
-      "reason": "同一主版本的最新正式版"
+      "reason": "跟随 Frappe v16 主版本最新正式版"
     },
     {
       "key": "INSIGHTS_VERSION",
@@ -59,7 +60,7 @@
       "current": "v3.51.0",
       "target": "v3.51.0",
       "commit": null,
-      "reason": "同一主版本的最新正式版"
+      "reason": "保持当前主版本的最新正式版"
     },
     {
       "key": "FENGJING_VERSION",
@@ -86,7 +87,7 @@
       "current": "v15.11.3",
       "target": "v15.11.3",
       "commit": null,
-      "reason": "同一主版本的最新正式版"
+      "reason": "保持当前主版本的最新正式版"
     },
     {
       "key": "BUILDER_VERSION",
@@ -95,7 +96,7 @@
       "current": "v1.40.1",
       "target": "v1.40.1",
       "commit": null,
-      "reason": "同一主版本的最新正式版"
+      "reason": "保持当前主版本的最新正式版"
     },
     {
       "key": "WIKI_VERSION",
@@ -140,7 +141,7 @@
       "current": "v16.1.0",
       "target": "v16.1.0",
       "commit": null,
-      "reason": "同一主版本的最新正式版"
+      "reason": "保持当前主版本的最新正式版"
     },
     {
       "key": "WHATSAPP_VERSION",
@@ -149,7 +150,7 @@
       "current": "v1.4.0",
       "target": "v1.4.0",
       "commit": null,
-      "reason": "同一主版本的最新正式版"
+      "reason": "保持当前主版本的最新正式版"
     }
   ]
 }
