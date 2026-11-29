@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "status": "candidate",
-  "generated_at": "2026-11-29T16:59:29+08:00",
+  "generated_at": "2026-11-29T18:47:45+08:00",
   "core_major": 16,
   "core_version": "v16.61.0",
-  "image_tag": "v16.61.0-20261129.165929",
-  "product_tag": "v16.61.0-20261129.165929-pcf0bd22e488a",
+  "image_tag": "v16.61.0-20261129.184745",
+  "product_tag": "v16.61.0-20261129.184745-pcf0bd22e488a",
   "product_revision": "cf0bd22e488a",
   "product_sources": {
     "dyeing_finishing": "be37dfaa5b2242a09a416f282e3bace7f012c79dc4019272e7582a8dc9ef6d9e",
@@ -13,9 +13,9 @@
     "license_core": "f1cd37afa321b9eb2fd57c2361ded2498d27c1d1fef63cbfc2e18f0310005132",
     "weaving_erp": "3e0ab5d85bffdaa290673be61bc55f3787841bfe4e60ace07f5021d90ecd094c"
   },
-  "base_image": "crpi-ttjxp96yyxek6ba4.cn-shanghai.personal.cr.aliyuncs.com/huangxiaolin/16-neizhang:base-v16.61.0-20261129.165929",
-  "candidate_image": "crpi-ttjxp96yyxek6ba4.cn-shanghai.personal.cr.aliyuncs.com/huangxiaolin/16-neizhang:v16.61.0-20261129.165929-pcf0bd22e488a",
-  "changes": 1,
+  "base_image": "crpi-ttjxp96yyxek6ba4.cn-shanghai.personal.cr.aliyuncs.com/huangxiaolin/16-neizhang:base-v16.61.0-20261129.184745",
+  "candidate_image": "crpi-ttjxp96yyxek6ba4.cn-shanghai.personal.cr.aliyuncs.com/huangxiaolin/16-neizhang:v16.61.0-20261129.184745-pcf0bd22e488a",
+  "changes": 0,
   "apps": [
     {
       "key": "FRAPPE_VERSION",
@@ -48,7 +48,7 @@
       "key": "CRM_VERSION",
       "name": "CRM",
       "repository": "https://github.com/frappe/crm.git",
-      "current": "v1.92.0",
+      "current": "v16.5.0",
       "target": "v16.5.0",
       "commit": null,
       "reason": "跟随 Frappe v16 主版本最新正式版"
@@ -68,7 +68,7 @@
       "repository": "https://github.com/1060778506/fengjing_app.git",
       "current": "develop",
       "target": "develop",
-      "commit": "945d07ffe9b3da5b1d96e042f22d417a2c93349c",
+      "commit": "19734fa4752f58b2ab11722fce3c4d26f156e1b0",
       "reason": "保留分支并锁定远程提交"
     },
     {
