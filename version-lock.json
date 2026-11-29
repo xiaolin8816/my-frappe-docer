@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "status": "candidate",
-  "generated_at": "2026-11-29T21:57:27+08:00",
+  "generated_at": "2026-11-30T02:29:11+08:00",
   "core_major": 16,
   "core_version": "v16.61.0",
-  "image_tag": "v16.61.0-20261129.215727",
-  "product_tag": "v16.61.0-20261129.215727-pb4cdf9b4cf03",
+  "image_tag": "v16.61.0-20261130.022911",
+  "product_tag": "v16.61.0-20261130.022911-pb4cdf9b4cf03",
   "product_revision": "b4cdf9b4cf03",
   "product_sources": {
     "dyeing_finishing": "4c7a570f3919e80f715bcf8037c25e0a585c766134ccf450c4a200602039f768",
@@ -13,8 +13,8 @@
     "license_core": "f1cd37afa321b9eb2fd57c2361ded2498d27c1d1fef63cbfc2e18f0310005132",
     "weaving_erp": "6ad7608dac5017bc70be80a6772f3cacaa2eb4c0ee1a2293cd52c051afc921e0"
   },
-  "base_image": "crpi-ttjxp96yyxek6ba4.cn-shanghai.personal.cr.aliyuncs.com/huangxiaolin/16-neizhang:base-v16.61.0-20261129.215727",
-  "candidate_image": "crpi-ttjxp96yyxek6ba4.cn-shanghai.personal.cr.aliyuncs.com/huangxiaolin/16-neizhang:v16.61.0-20261129.215727-pb4cdf9b4cf03",
+  "base_image": "crpi-ttjxp96yyxek6ba4.cn-shanghai.personal.cr.aliyuncs.com/huangxiaolin/16-neizhang:base-v16.61.0-20261130.022911",
+  "candidate_image": "crpi-ttjxp96yyxek6ba4.cn-shanghai.personal.cr.aliyuncs.com/huangxiaolin/16-neizhang:v16.61.0-20261130.022911-pb4cdf9b4cf03",
   "changes": 0,
   "apps": [
     {
@@ -68,7 +68,7 @@
       "repository": "https://github.com/1060778506/fengjing_app.git",
       "current": "develop",
       "target": "develop",
-      "commit": "a4bafceee1f32c3a99ea7edff56901e8069044a4",
+      "commit": "cc9ea988cfe516c5887f7a84e2580a119d02faca",
       "reason": "保留分支并锁定远程提交"
     },
     {
