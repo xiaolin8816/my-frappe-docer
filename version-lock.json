@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
   "status": "candidate",
-  "generated_at": "2026-11-30T22:32:29+08:00",
+  "generated_at": "2026-12-03T17:22:57+08:00",
   "core_major": 16,
-  "core_version": "v16.61.0",
-  "image_tag": "v16.61.0-20261130.223229",
-  "product_tag": "v16.61.0-20261130.223229-p614bdab9b122",
-  "product_revision": "614bdab9b122",
+  "core_version": "v16.62.0",
+  "image_tag": "v16.62.0-20261203.172257",
+  "product_tag": "v16.62.0-20261203.172257-p77b3a40cfd07",
+  "product_revision": "77b3a40cfd07",
   "product_sources": {
-    "dyeing_finishing": "37ccb0ee1dcb47a97bd429a0fe26e9be51137bd106e7cd3895db4a2e1b4045d4",
-    "visual_print": "d39f2a05dd55000f99885b698347cc14a90154ae89b2ac3aaa7f5bb0267782b8",
+    "dyeing_finishing": "0f823f4c4d208adcb3bdbe71d77f0ced904265e9afd8e85fd20b5a1274821990",
+    "visual_print": "592da32e4c58508c52a5b037419f9f437ad020929ae5cfaf78e9d8df69864202",
     "license_core": "87e3361c030bf7715cd96e10ced69a9f46bdaa99a994d2dfe039f54b79f91820",
-    "weaving_erp": "1be6d9f104766dba1758bace54a6a0da262b7da730020a30ffec14034558f904"
+    "weaving_erp": "3534fbbf41fd435345274543a369b9cb7ee345371e4c2034973de8e7f41ee2ce"
   },
-  "base_image": "crpi-ttjxp96yyxek6ba4.cn-shanghai.personal.cr.aliyuncs.com/huangxiaolin/16-neizhang:base-v16.61.0-20261130.223229",
-  "candidate_image": "crpi-ttjxp96yyxek6ba4.cn-shanghai.personal.cr.aliyuncs.com/huangxiaolin/16-neizhang:v16.61.0-20261130.223229-p614bdab9b122",
-  "changes": 1,
+  "base_image": "crpi-ttjxp96yyxek6ba4.cn-shanghai.personal.cr.aliyuncs.com/huangxiaolin/16-neizhang:base-v16.62.0-20261203.172257",
+  "candidate_image": "crpi-ttjxp96yyxek6ba4.cn-shanghai.personal.cr.aliyuncs.com/huangxiaolin/16-neizhang:v16.62.0-20261203.172257-p77b3a40cfd07",
+  "changes": 4,
   "apps": [
     {
       "key": "FRAPPE_VERSION",
       "name": "Frappe",
       "repository": "https://github.com/frappe/frappe.git",
       "current": "v16.61.0",
-      "target": "v16.61.0",
+      "target": "v16.62.0",
       "commit": null,
       "reason": "核心共同稳定版本"
     },
@@ -31,7 +31,7 @@
       "name": "ERPNext",
       "repository": "https://github.com/frappe/erpnext.git",
       "current": "v16.61.0",
-      "target": "v16.61.0",
+      "target": "v16.62.0",
       "commit": null,
       "reason": "核心共同稳定版本"
     },
@@ -40,7 +40,7 @@
       "name": "HRMS",
       "repository": "https://github.com/frappe/hrms.git",
       "current": "v16.60.1",
-      "target": "v16.60.1",
+      "target": "v16.60.2",
       "commit": null,
       "reason": "跟随 Frappe v16 主版本最新正式版"
     },
@@ -48,7 +48,7 @@
       "key": "CRM_VERSION",
       "name": "CRM",
       "repository": "https://github.com/frappe/crm.git",
-      "current": "v16.5.0",
+      "current": "v16.5.1",
       "target": "v16.5.1",
       "commit": null,
       "reason": "跟随 Frappe v16 主版本最新正式版"
@@ -68,7 +68,7 @@
       "repository": "https://github.com/1060778506/fengjing_app.git",
       "current": "develop",
       "target": "develop",
-      "commit": "d0db668fd348715f25c63d1dfdc923f3d40bdae3",
+      "commit": "3547ac3b437a028cf3acdad4060fdfca616a842c",
       "reason": "保留分支并锁定远程提交"
     },
     {
@@ -148,7 +148,7 @@
       "name": "Whatsapp",
       "repository": "https://github.com/frappe/whatsapp.git",
       "current": "v1.4.0",
-      "target": "v1.4.0",
+      "target": "v1.5.0",
       "commit": null,
       "reason": "保持当前主版本的最新正式版"
     }
