@@ -272,7 +272,6 @@ jobs:
           # Node 24.18.0
           # Yarn 1.22.22
           # Typst 0.15.0
-          # Codex
           # ============================================================
 
           cat > backend_patch.txt <<'EOF'
@@ -297,11 +296,9 @@ jobs:
               nvm alias default v24.18.0 && \
               npm config set registry https://registry.npmmirror.com && \
               npm install -g yarn@1.22.22 --force && \
-              npm install -g @openai/codex && \
               node --version && \
               npm --version && \
-              yarn --version && \
-              codex --version \
+              yarn --version \
               ' && \
               chown -R frappe:root /home/frappe/.nvm
 
@@ -371,9 +368,6 @@ jobs:
               echo "----- TYPST -----" && \
               which typst && \
               typst --version && \
-              echo "----- CODEX -----" && \
-              which codex && \
-              codex --version && \
               echo "========================================" && \
               echo "Backend 环境 OK" && \
               echo "========================================"
@@ -707,16 +701,6 @@ jobs:
               which typst
 
               typst --version
-
-
-              echo ""
-              echo "========================================"
-              echo "Codex"
-              echo "========================================"
-
-              which codex
-
-              codex --version
 
 
               echo ""
