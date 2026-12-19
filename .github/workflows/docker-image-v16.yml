@@ -79,43 +79,51 @@ jobs:
 
           socket_block = text[socket_start:socket_end]
 
-          old_origin = (
-              "proxy_set_header Origin "
-              "$proxy_x_forwarded_proto://${FRAPPE_SITE_NAME_HEADER};"
-          )
-          new_origin = (
-              "proxy_set_header Origin "
-              "$proxy_x_forwarded_proto://$http_host;"
-          )
+          managed_origin = "proxy_set_header Origin $socketio_origin;"
 
-          old_host = "proxy_set_header Host $host;"
-          new_host = "proxy_set_header Host $http_host;"
-
-          if old_origin not in socket_block:
-              raise SystemExit(
-                  "ERROR: 找不到SocketIO的Origin配置，官方模板可能已变化"
+          if managed_origin in socket_block:
+              # New frappe_docker versions validate the browser Origin through
+              # $socketio_origin and already preserve non-standard HTTPS ports.
+              # Replacing that logic would weaken the official same-origin check.
+              print("官方SocketIO同源及非标准端口配置已存在，跳过旧版补丁")
+          else:
+              old_origin = (
+                  "proxy_set_header Origin "
+                  "$proxy_x_forwarded_proto://${FRAPPE_SITE_NAME_HEADER};"
+              )
+              new_origin = (
+                  "proxy_set_header Origin "
+                  "$proxy_x_forwarded_proto://$http_host;"
               )
 
-          if old_host not in socket_block:
-              raise SystemExit(
-                  "ERROR: 找不到SocketIO的Host配置，官方模板可能已变化"
+              old_host = "proxy_set_header Host $host;"
+              new_host = "proxy_set_header Host $http_host;"
+
+              if old_origin not in socket_block:
+                  raise SystemExit(
+                      "ERROR: 无法识别官方SocketIO Origin配置，停止修改Nginx模板"
+                  )
+
+              socket_block = socket_block.replace(
+                  old_origin, new_origin, 1
+              )
+              if old_host in socket_block:
+                  socket_block = socket_block.replace(
+                      old_host, new_host, 1
+                  )
+              elif new_host not in socket_block:
+                  raise SystemExit(
+                      "ERROR: 无法识别官方SocketIO Host配置，停止修改Nginx模板"
+                  )
+
+              text = (
+                  text[:socket_start]
+                  + socket_block
+                  + text[socket_end:]
               )
 
-          socket_block = socket_block.replace(
-              old_origin, new_origin, 1
-          )
-          socket_block = socket_block.replace(
-              old_host, new_host, 1
-          )
-
-          text = (
-              text[:socket_start]
-              + socket_block
-              + text[socket_end:]
-          )
-
-          path.write_text(text)
-          print("SocketIO Nginx模板补丁已应用")
+              path.write_text(text)
+              print("旧版SocketIO Nginx模板补丁已应用")
           PY
 
 
