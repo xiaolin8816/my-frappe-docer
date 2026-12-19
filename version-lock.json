@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "status": "candidate",
-  "generated_at": "2026-12-05T02:18:37+08:00",
+  "generated_at": "2026-12-19T11:39:17+08:00",
   "core_major": 16,
   "core_version": "v16.62.0",
-  "image_tag": "v16.62.0-20261205.021837",
-  "product_tag": "v16.62.0-20261205.021837-p5d73ccd3011e",
-  "product_revision": "5d73ccd3011e",
+  "image_tag": "v16.62.0-20261219.113917",
+  "product_tag": "v16.62.0-20261219.113917-p643d3bdc009f",
+  "product_revision": "643d3bdc009f",
   "product_sources": {
-    "dyeing_finishing": "73ad7f8c27c47fe36a7e534543c06c009f2effae93ebe45dddcf870906606fa2",
-    "visual_print": "20a0a6b4be36fdfd719a549e1519217a4004304af9a97e39e0ce548e25a6ef6d",
-    "license_core": "87e3361c030bf7715cd96e10ced69a9f46bdaa99a994d2dfe039f54b79f91820",
-    "weaving_erp": "7cce25f312d42644137b01a372f187a9426762c66905bf7e40d3bd89014b89fa",
-    "metal_plating": "827e0df97cd8fc2b167b92d3e68c6f4c8672a3b475a6ef547b82679bb864c609"
+    "dyeing_finishing": "dd31547104f9a3d466be46aa9d802449be32645d586db5dc1fde658221418326",
+    "visual_print": "2c33a25f800c276b75d19d3693ba963ba1006d94340caf41963835b718e1cb69",
+    "license_core": "65a4ebb2b11a6ea432687efb97c307ba22898bb947e6a2eee4fad5c7902a8a83",
+    "weaving_erp": "c3847306356a1707cf40e8fd438bcc2ea8031acad3ff2a66b09647d746df94a9",
+    "metal_plating": "73124a53846f656121226392cc6c75a938288754e938565489a1f28b3b49be42"
   },
-  "base_image": "crpi-ttjxp96yyxek6ba4.cn-shanghai.personal.cr.aliyuncs.com/huangxiaolin/16-neizhang:base-v16.62.0-20261205.021837",
-  "candidate_image": "crpi-ttjxp96yyxek6ba4.cn-shanghai.personal.cr.aliyuncs.com/huangxiaolin/16-neizhang:v16.62.0-20261205.021837-p5d73ccd3011e",
-  "changes": 1,
+  "base_image": "crpi-ttjxp96yyxek6ba4.cn-shanghai.personal.cr.aliyuncs.com/huangxiaolin/16-neizhang:base-v16.62.0-20261219.113917",
+  "candidate_image": "crpi-ttjxp96yyxek6ba4.cn-shanghai.personal.cr.aliyuncs.com/huangxiaolin/16-neizhang:v16.62.0-20261219.113917-p643d3bdc009f",
+  "changes": 4,
   "apps": [
     {
       "key": "FRAPPE_VERSION",
@@ -41,7 +41,7 @@
       "name": "HRMS",
       "repository": "https://github.com/frappe/hrms.git",
       "current": "v16.60.2",
-      "target": "v16.60.2",
+      "target": "v16.61.0",
       "commit": null,
       "reason": "跟随 Frappe v16 主版本最新正式版"
     },
@@ -49,8 +49,8 @@
       "key": "CRM_VERSION",
       "name": "CRM",
       "repository": "https://github.com/frappe/crm.git",
-      "current": "v16.6.0",
-      "target": "v16.7.0",
+      "current": "v16.7.0",
+      "target": "v16.10.0",
       "commit": null,
       "reason": "跟随 Frappe v16 主版本最新正式版"
     },
@@ -59,7 +59,7 @@
       "name": "Insights",
       "repository": "https://github.com/frappe/insights.git",
       "current": "v3.51.0",
-      "target": "v3.51.0",
+      "target": "v3.52.1",
       "commit": null,
       "reason": "保持当前主版本的最新正式版"
     },
@@ -69,7 +69,7 @@
       "repository": "https://github.com/1060778506/fengjing_app.git",
       "current": "develop",
       "target": "develop",
-      "commit": "2bd51796eb5404321e051e7dc103460d341c87e3",
+      "commit": "3416ed7edd40582ec635f23cc21a287ffefc6147",
       "reason": "保留分支并锁定远程提交"
     },
     {
@@ -78,7 +78,7 @@
       "repository": "https://gitee.com/yuzelin/erpnext_china.git",
       "current": "master",
       "target": "master",
-      "commit": "a8237e61289729843bb7ea512b48da4180210feb",
+      "commit": "91dcaeba438beec2dbdacdac77622afb729ef666",
       "reason": "保留分支并锁定远程提交"
     },
     {
@@ -132,7 +132,7 @@
       "repository": "https://github.com/frappe/webshop.git",
       "current": "version-16",
       "target": "version-16",
-      "commit": "5d14c61f4a771587ebdc0b6a1fec2c8921cf60bf",
+      "commit": "514190bb9044b629c15a38b723e76cccc89ca7f1",
       "reason": "保留分支并锁定远程提交"
     },
     {
@@ -149,7 +149,7 @@
       "name": "Whatsapp",
       "repository": "https://github.com/frappe/whatsapp.git",
       "current": "v1.5.0",
-      "target": "v1.5.0",
+      "target": "v1.9.0",
       "commit": null,
       "reason": "保持当前主版本的最新正式版"
     }
