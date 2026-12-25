@@ -1,22 +1,23 @@
 {
   "schema_version": 1,
   "status": "candidate",
-  "generated_at": "2026-12-20T22:03:38+08:00",
+  "generated_at": "2026-12-25T23:01:28+08:00",
   "core_major": 16,
   "core_version": "v16.62.0",
-  "image_tag": "v16.62.0-20261220.220338",
-  "product_tag": "v16.62.0-20261220.220338-p01ba6b356940",
-  "product_revision": "01ba6b356940",
+  "image_tag": "v16.62.0-20261225.230128",
+  "product_tag": "v16.62.0-20261225.230128-pe1e69b7d9f7f",
+  "product_revision": "e1e69b7d9f7f",
   "product_sources": {
-    "dyeing_finishing": "bb5926e462783b1753f6070d0daf3c1d33ddbf678e45c8156c9261d36c91de33",
-    "visual_print": "6d47b68b829e4cbca9ef7e9383d5fa5d07292a53e9c595ea672819d72a517610",
+    "dyeing_finishing": "f5261f84dc65173d74615c5e22f789a42262264c19be9b0aa7ed48a62e70f2b2",
+    "visual_print": "0aa0254e8ec2d119f102675031cff512a5c365e641b707d3b86497820f6a7d46",
     "license_core": "65a4ebb2b11a6ea432687efb97c307ba22898bb947e6a2eee4fad5c7902a8a83",
     "weaving_erp": "c3847306356a1707cf40e8fd438bcc2ea8031acad3ff2a66b09647d746df94a9",
-    "metal_plating": "1e604287fb24d726943b32e55c1518bef770bd519882ac489472a9ff78b013bd"
+    "metal_plating": "675bc515127922ea9d4ab94d2209d6d92286ef7f512363f0606aec066105bb31",
+    "business_access": "f01d0319e1ffcba928094d518776768967471964685ef2de253a03b5c81411be"
   },
-  "base_image": "crpi-ttjxp96yyxek6ba4.cn-shanghai.personal.cr.aliyuncs.com/huangxiaolin/16-neizhang:base-v16.62.0-20261220.220338",
-  "candidate_image": "crpi-ttjxp96yyxek6ba4.cn-shanghai.personal.cr.aliyuncs.com/huangxiaolin/16-neizhang:v16.62.0-20261220.220338-p01ba6b356940",
-  "changes": 0,
+  "base_image": "crpi-ttjxp96yyxek6ba4.cn-shanghai.personal.cr.aliyuncs.com/huangxiaolin/16-neizhang:base-v16.62.0-20261225.230128",
+  "candidate_image": "crpi-ttjxp96yyxek6ba4.cn-shanghai.personal.cr.aliyuncs.com/huangxiaolin/16-neizhang:v16.62.0-20261225.230128-pe1e69b7d9f7f",
+  "changes": 2,
   "apps": [
     {
       "key": "FRAPPE_VERSION",
@@ -41,7 +42,7 @@
       "name": "HRMS",
       "repository": "https://github.com/frappe/hrms.git",
       "current": "v16.61.0",
-      "target": "v16.61.0",
+      "target": "v16.62.0",
       "commit": null,
       "reason": "跟随 Frappe v16 主版本最新正式版"
     },
@@ -59,7 +60,7 @@
       "name": "Insights",
       "repository": "https://github.com/frappe/insights.git",
       "current": "v3.52.1",
-      "target": "v3.52.1",
+      "target": "v3.52.2",
       "commit": null,
       "reason": "保持当前主版本的最新正式版"
     },
@@ -69,7 +70,7 @@
       "repository": "https://github.com/1060778506/fengjing_app.git",
       "current": "develop",
       "target": "develop",
-      "commit": "3416ed7edd40582ec635f23cc21a287ffefc6147",
+      "commit": "338469cc41b8e489d3c66415d265d9be2a047949",
       "reason": "保留分支并锁定远程提交"
     },
     {
@@ -78,7 +79,7 @@
       "repository": "https://gitee.com/yuzelin/erpnext_china.git",
       "current": "master",
       "target": "master",
-      "commit": "91dcaeba438beec2dbdacdac77622afb729ef666",
+      "commit": "f90c12c7f8b7517dd70c769b3d9884a7d05d72f6",
       "reason": "保留分支并锁定远程提交"
     },
     {
@@ -123,7 +124,7 @@
       "repository": "https://github.com/frappe/payments.git",
       "current": "version-16",
       "target": "version-16",
-      "commit": "b51f7a9887e1182d114598f0b8ab3ff06150ca0e",
+      "commit": "ab836837e5dd2ed41ddf09d9eb9d2155648f0798",
       "reason": "保留分支并锁定远程提交"
     },
     {
