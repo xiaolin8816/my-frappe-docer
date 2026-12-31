@@ -7,11 +7,11 @@ on:
 
 env:
   # 由镜像管理器智能更新；生产部署可据此精确识别和回退镜像。
-  image_version: v16.69.1-20261231.163000
-  frappe_version: v16.69.1          # https://github.com/frappe/frappe/tags
-  erpnext_version: v16.64.2         # https://github.com/frappe/erpnext/tags
-  hrms_version: v16.62.0            # https://github.com/frappe/hrms/tags
-  crm_version: v16.10.0              # https://github.com/frappe/crm/tags
+  image_version: v16.62.0-20270101.022527
+  frappe_version: v16.62.0          # https://github.com/frappe/frappe/tags
+  erpnext_version: v16.62.0         # https://github.com/frappe/erpnext/tags
+  hrms_version: v16.62.1            # https://github.com/frappe/hrms/tags
+  crm_version: v16.11.0              # https://github.com/frappe/crm/tags
   insights_version: v3.52.2         # https://github.com/frappe/insights/tags
 
   fengjing_version: develop         # https://github.com/1060778506/fengjing_app/branches
